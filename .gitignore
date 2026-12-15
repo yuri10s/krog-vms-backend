@@ -1,0 +1,54 @@
+# Build results
+bin/
+obj/
+.vs/
+.vscode/
+*.dll
+*.exe
+*.pdb
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# User-specific
+appsettings.local.json
+local.settings.json
+
+# Temporary
+temp/
+tmp/
+*.tmp
+
+# Environment
+.env
+.env.local
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Testing
+TestResults/
+coverage/
+.coverage
